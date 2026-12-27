@@ -1,7 +1,2 @@
-# World TV Kodi Edition
-Anteprima 0.3.1, tre interfacce native Kodi: Atlas / Navigator / Grand Tour. Apri World TV dalla prima voce. Travel con itinerario o random, timer e tre fallback. Test sul dispositivo richiesto.
-Sito GitHub Pages: Settings → Pages → Deploy from a branch → main / (root).
-Kodi: Gestione file → Aggiungi sorgente: https://jdshimoda.github.io/World-TV-Kodi/ 
-Installa da ZIP → World TV → repository.worldtv.kodi-1.0.1.zip.
-Installa da repository → World TV Repository → Add-on video → World TV.
-Il catalogo include tutti i 426 flussi HLS nativi del catalogo desktop, incluse voci non ancora verificate su Kodi. Disponibilità e diritti territoriali variabili; non aggira DRM o login. I manifest non sono stati riprovati ora. Preferiti locali sul dispositivo; aggiornamenti mantengono lo stesso ID.
+# World TV Kodi 0.4.0 + Home Hub 1.0.1
+Installa `worldtv.zip` prima, poi `homehub.zip` se vuoi la skin generale Kodi. Non disinstallare. Il catalogo è l'unione dei 766 flussi HLS nativi Desktop, inclusi integralmente i 426 Android. Le dirette sono soggette a disponibilità geografica e modifiche della sorgente; non sono state tutte riprodotte su Kodi. La skin Home Hub è basata su Estuary Kodi 21 Omega; codice GPL-2.0 e artwork CC-BY-SA-4.0, fonte completa `homehub-source.zip`, licenza/attribuzioni incluse. Test fisico Fire Stick richiesto. Per ripristinare la skin precedente: Impostazioni > Interfaccia > Skin.
